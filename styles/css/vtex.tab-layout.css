@@ -1,0 +1,50 @@
+
+.container--tabListContainer .listItemActive {
+  background-color: transparent !important;
+  color: black !important;
+
+}
+
+.listItemActive :global(.vtex-button)  {
+background-color: transparent !important;
+border-color: transparent !important;
+}
+
+.listItemActive :global(.vtex-button__label)  {
+color:black
+}
+
+.container--tabListContainer .tabListItem {
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.3s ease-in-out;
+}
+
+.container--tabListContainer .listItemActive {
+  border-bottom: 2px solid black;
+}
+
+.contentItem {
+  display: flex;
+  align-items: center;  
+  flex-wrap: wrap;  
+  
+}
+
+:global(.vtex-tab-layout-0-x-contentItem) {
+ gap: 10px;
+}
+
+:global(.vtex-tab-layout-0-x-listContainer) {
+ justify-content: flex-start;
+}
+
+.listItem :global(.vtex-button__label)  {
+color:black
+}
+
+:global(.vtex-tab-layout-0-x-listItemActive) {
+  height: 40px;
+  border-bottom: 2px solid black;
+}
+
+

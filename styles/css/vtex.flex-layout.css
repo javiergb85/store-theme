@@ -1,3 +1,19 @@
+.flexRow--main-row{
+  justify-content: center;
+
+}
+.flexCol--main-col{
+  margin: 0 auto;
+  width: 50%;
+
+  
+}
+
+:global(.vtex-flex-layout-0-x-flexColChild--main-col) {
+justify-items: center;
+margin-block: 1rem;
+}
+
 .flexRowContent--menu-link,
 .flexRowContent--main-header {
   padding: 0 0.5rem;

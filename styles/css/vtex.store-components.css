@@ -33,7 +33,9 @@
   display: flex;
   color: #fff;
 }
-
+.logoImage {
+  height: 100px;
+}
 .inputGroup :global(.vtex-styleguide-9-x-hideDecorators) {
   background-color: transparent;
   color: #fff;

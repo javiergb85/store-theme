@@ -1,19 +1,302 @@
 {
   "store.home": {
     "blocks": [
-      "list-context.image-list#demo",
+      "list-context.image-list#main",
       /* You can make references to blocks defined in other files.
        * For example, `flex-layout.row#deals` is defined in the `deals.json` file. */
       "flex-layout.row#deals",
       "__fold__",
       "rich-text#shelf-title",
-      "flex-layout.row#shelf",
+      "flex-layout.row#home",
+      
       "info-card#home",
       "rich-text#question",
       "rich-text#link",
       "newsletter"
     ]
   },
+
+  "flex-layout.row#home": {
+    "children": ["flex-layout.col#home"],
+    "props": {
+      "blockClass":"main-row"
+    }
+  },
+
+   "flex-layout.col#home": {
+    "children": ["flex-layout.row#shelf", "tab-layout#home-tabs"],
+    "props": {
+      "blockClass":"main-col"
+    }
+  },
+
+  "tab-layout#home-tabs": {
+  "children": [
+    "tab-list#home-tabs",
+    "tab-content#home-tabs"
+  ],
+  "props": {
+    "blockClass":"tabListContainer"
+  }
+},
+
+"tab-list#home-tabs": {
+  "children": [
+    "tab-list.item#tab1",
+    "tab-list.item#tab2",
+    "tab-list.item#tab3"
+  ]
+},
+
+"tab-list.item#tab1": {
+  "props": {
+    "label": "TECNOLOGÍA",
+    "tabId": "tech-tab"
+   
+  }
+},
+
+"tab-list.item#tab2": {
+  "props": {
+    "label": "OFERTAS",
+    "tabId": "tech-tab2"
+   
+  }
+},
+"tab-list.item#tab3": {
+  "props": {
+    "label": "HOGAR",
+    "tabId": "tech-tab3"
+  
+  }
+},
+
+
+"tab-content#home-tabs": {
+  "children": [
+    "tab-content.item#tab1",
+    "tab-content.item#tab2",
+    "tab-content.item#tab3"
+  ]
+},
+
+"tab-content.item#tab1": {
+  "props": {
+    "tabId": "tech-tab"
+  },
+  "children": [
+    "list-context.image-list#cards1"
+  ]
+},
+"tab-content.item#tab2": {
+  "props": {
+    "tabId": "tech-tab2"
+  },
+  "children": [
+    "list-context.image-list#cards2"
+  ]
+},
+"tab-content.item#tab3": {
+  "props": {
+    "tabId": "tech-tab3"
+  },
+  "children": [
+    "list-context.image-list#cards3"
+  ]
+},
+
+
+"list-context.image-list#cards1": {
+  "children": [
+    "image#card1",
+    "image#card2",
+    "image#card3",
+    "image#card4"
+  ],
+  "props": {
+    "images": [
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/d5a17796-164e-47b6-aecd-49278b177f46___ec0b43b78d2a4497e2efb0007a80b46c.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 1"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/8a61b18b-739f-409d-8dc1-b83adc45e8d0___1d391ca6d4bc5dc0d89368302c33cf07.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 1"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/48a7d038-ac30-4a80-a1a9-ca03cfee768b___b6625e8c7c240f87517919287b202414.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 1"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/c067f6b5-f57c-418a-a345-e06901d386d6___614145e2c7d5461f3385e709efb87e29.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 1"
+      }
+ 
+    ]
+  }
+},
+
+"image#card1": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/d5a17796-164e-47b6-aecd-49278b177f46___ec0b43b78d2a4497e2efb0007a80b46c.jpg",
+    "alt": "Descripción de la tarjeta 1",
+    "height": 400
+  }
+},
+"image#card2": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/8a61b18b-739f-409d-8dc1-b83adc45e8d0___1d391ca6d4bc5dc0d89368302c33cf07.jpg",
+    "alt": "Descripción de la tarjeta 2",
+     "height": 400
+  }
+},
+"image#card3": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/48a7d038-ac30-4a80-a1a9-ca03cfee768b___b6625e8c7c240f87517919287b202414.jpg",
+    "alt": "Descripción de la tarjeta 3",
+     "height": 400
+  }
+},
+"image#card4": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/c067f6b5-f57c-418a-a345-e06901d386d6___614145e2c7d5461f3385e709efb87e29.jpg",
+    "alt": "Descripción de la tarjeta 4",
+     "height": 400
+  }
+},
+
+"list-context.image-list#cards2": {
+  "children": [
+    "image#card5",
+    "image#card6",
+    "image#card7",
+    "image#card8"
+  ],
+  "props": {
+    "images": [
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/2bf03e83-bc9a-442c-8fb6-442eae594d11___4426faed89c5f924711d31541635b0e2.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 5"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/028dc816-c092-419f-bc50-c0ae070131e6___a8d1b79dc43c52bd3c2dc5952264d783.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 6"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/3f378e26-d6a0-4969-976a-8cfb8374a7c6___889d97a5ee055563969c87e847b1cd87.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 7"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/ffd2d592-e82f-4829-a22f-819102828a01___ecb5897cfa9461734e9ce9a3833a0063.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 8"
+      }
+ 
+    ]
+  }
+},
+
+"image#card5": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/2bf03e83-bc9a-442c-8fb6-442eae594d11___4426faed89c5f924711d31541635b0e2.jpg",
+    "alt": "Descripción de la tarjeta 5",
+    "height": 400
+  }
+},
+"image#card6": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/028dc816-c092-419f-bc50-c0ae070131e6___a8d1b79dc43c52bd3c2dc5952264d783.jpg",
+    "alt": "Descripción de la tarjeta 6",
+     "height": 400
+  }
+},
+"image#card7": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/3f378e26-d6a0-4969-976a-8cfb8374a7c6___889d97a5ee055563969c87e847b1cd87.jpg",
+    "alt": "Descripción de la tarjeta 7",
+     "height": 400
+  }
+},
+"image#card8": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/ffd2d592-e82f-4829-a22f-819102828a01___ecb5897cfa9461734e9ce9a3833a0063.jpg",
+    "alt": "Descripción de la tarjeta 8",
+     "height": 400
+  }
+},
+
+
+"list-context.image-list#cards3": {
+  "children": [
+    "image#card9",
+    "image#card10",
+    "image#card11",
+    "image#card12"
+  ],
+  "props": {
+    "images": [
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/fa706627-2891-4b93-9097-84242a5fde40___c3ef6de11865d2b61488a764c5776a22.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 9"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/d9ccbbb8-c131-4ff5-bdef-46e3aa4ea772___cb5781caad5d973eeb48d76d59a00882.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 10"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/56b7a6d2-85af-49cb-ab67-f92b56cf7132___93ee37004a3cc6dc676fd16cb27d4ede.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 11"
+      },
+      {
+        "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/81f6c63a-2bc0-4864-bf40-02f2447f43f1___f6c336aa554f4d2089a92ab7697c3181.jpg",
+        "description": "Descripción de la tarjeta 1",
+        "title": "Nombre de la Tarjeta 12"
+      }
+ 
+    ]
+  }
+},
+
+"image#card9": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/fa706627-2891-4b93-9097-84242a5fde40___c3ef6de11865d2b61488a764c5776a22.jpg",
+    "alt": "Descripción de la tarjeta 9",
+    "height": 400
+  }
+},
+"image#card10": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/d9ccbbb8-c131-4ff5-bdef-46e3aa4ea772___cb5781caad5d973eeb48d76d59a00882.jpg",
+    "alt": "Descripción de la tarjeta 10",
+     "height": 400
+  }
+},
+"image#card11": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/56b7a6d2-85af-49cb-ab67-f92b56cf7132___93ee37004a3cc6dc676fd16cb27d4ede.jpg",
+    "alt": "Descripción de la tarjeta 11",
+     "height": 400
+  }
+},
+"image#card12": {
+  "props": {
+    "src": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/81f6c63a-2bc0-4864-bf40-02f2447f43f1___f6c336aa554f4d2089a92ab7697c3181.jpg",
+    "alt": "Descripción de la tarjeta 12",
+     "height": 400
+  }
+},
+
+
 
   "list-context.image-list#demo": {
     "children": ["slider-layout#demo-images"],
@@ -33,6 +316,41 @@
     }
   },
   "slider-layout#demo-images": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 1,
+        "tablet": 1,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "desktopOnly",
+      "blockClass": "carousel"
+    }
+  },
+
+
+  "list-context.image-list#main": {
+    "children": ["slider-layout#demo-images"],
+    "props": {
+      "height": 570,
+      "preload": true,
+      "images": [
+        {
+          "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/19842c5b-99a6-4e6d-85c8-464b8ae900fe___a290687902bb458d23a01d9ea34ed6f9.jpg",
+          "mobileImage": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/19842c5b-99a6-4e6d-85c8-464b8ae900fe___a290687902bb458d23a01d9ea34ed6f9.jpg"
+        },
+        {
+          "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/2c45c3bc-6d25-48b4-9905-67a615795404___85dccac79ff6d77aa5cb67120e0cb7a6.jpg",
+          "mobileImage": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/2c45c3bc-6d25-48b4-9905-67a615795404___85dccac79ff6d77aa5cb67120e0cb7a6.jpg"
+        },
+        {
+          "image": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/fa9823d1-40de-4e5f-937e-339efa5adfbd___968ba0e501edced08704d7f1073dd8dc.jpg",
+          "mobileImage": "https://olimpica.vtexassets.com/assets/vtex.file-manager-graphql/images/fa9823d1-40de-4e5f-937e-339efa5adfbd___968ba0e501edced08704d7f1073dd8dc.jpg"
+        }
+      ]
+    }
+  },
+  "slider-layout#main-images": {
     "props": {
       "itemsPerPage": {
         "desktop": 1,
